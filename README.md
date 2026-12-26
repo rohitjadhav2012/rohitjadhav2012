@@ -1,232 +1,245 @@
-<div align="center">
+ 
+# 👋 Hi, I'm **Rohit Jadhav**
 
- <img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,50:142B50,100:0077B6&height=190&section=header&text=ROHIT%20JADHAV&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20DEVELOPMENT%20%7C%20AI%20%26%20ML%20%7C%20ENGINEERING&descSize=13&descAlignY=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&color=0:0B1020,50:142B50,100:0077B6\&height=190\&section=header\&text=ROHIT%20JADHAV\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=42\&desc=SOFTWARE%20DEVELOPMENT%20%7C%20AI%20%26%20ML%20%7C%20ENGINEERING\&descSize=13\&descAlignY=65\&animation=fadeIn)"/>
+### 💻 Computer Engineering Student · Web Developer · Problem Solver
 
-<br>
+**I build practical applications, explore new technologies, and turn ideas into working projects.**
+🎓 AI/ML Student | 💻 C • C++ • Java • Python • SQL | 🤖 Artificial Intelligence & Machine Learning | 🌐 HTML • CSS • JavaScript • Bootstrap | 🧩 DSA & Problem Solving | 🗄️ DBMS & MySQL | 📊 Data Analysis & Data Science | 🛠️ Git & GitHub | 🚀 Building Real-World Projects | 🔍 Exploring New Technologies | 🎯 Aspiring Software & AI/ML Engineer
 
-<a href="[https://github.com/rohitjadhav2012](https://github.com/rohitjadhav2012)">
-<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;Web+Developer+%7C+Problem+Solver;AI+%26+Machine+Learning+Enthusiast;Building+Ideas+Into+Real+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Aspiring+Software+Engineer;Web+Developer+%7C+Problem+Solver;AI+%26+Machine+Learning+Enthusiast;Building+Ideas+Into+Real+Applications)" />
-</a>
-
-<br>
-
-**I don't just learn technologies. I use them to build, experiment and solve problems.**
 
 <br>
 
-<a href="[https://github.com/rohitjadhav2012](https://github.com/rohitjadhav2012)">
-<img src="[https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge\&logo=github\&logoColor=white)"/>
-</a>
-<a href="[https://www.linkedin.com/in/rohit-jadhav-9474ab32a/](https://www.linkedin.com/in/rohit-jadhav-9474ab32a/)">
-<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-</a>
-<a href="[https://rohitjadhav-portfolio-site.app.orvisai.com](https://rohitjadhav-portfolio-site.app.orvisai.com)">
-<img src="[https://img.shields.io/badge/Portfolio-Explore-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-0891B2?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
-</a>
-<a href="[https://leetcode.com/u/Rohitjadhav2005/](https://leetcode.com/u/Rohitjadhav2005/)">
-<img src="[https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>
-</a>
-
-</div>
-
+ 
 ---
 
-## 01 / ENGINEER PROFILE
+## 🧭 About Me
 
-```yaml
-name: Rohit Jadhav
-education: Computer Engineering
-specialization: AI & Machine Learning
+I'm a **Computer Engineering student** focused on developing strong skills in **Web Development, Software Development, Databases, and Problem Solving**.
 
-identity:
-  - Aspiring Software Engineer
-  - Web Developer
-  - Problem Solver
+I learn primarily by building projects, experimenting with technologies, solving coding problems, and improving my implementations.
 
-interests:
-  - Full Stack Development
-  - Artificial Intelligence
-  - Machine Learning
-  - Data Structures & Algorithms
-  - Database Management
-
-philosophy: "Learn continuously. Build consistently. Improve constantly."
-
-current_status: Engineering My Future
+```text
+🎓 Computer Engineering Student
+💻 Web & Software Development
+🌐 Responsive Web Applications
+🧩 Data Structures & Algorithms
+🗄️ SQL & Database Management
+🚀 Real-World Project Development
+📚 Continuous Learning
 ```
 
-I'm a Computer Engineering student passionate about software development, web technologies, artificial intelligence and problem solving.
-
-I enjoy understanding how things work, experimenting with different technologies and transforming concepts into practical applications.
-
-My approach to development is simple:
-
-**Understand → Design → Develop → Test → Improve.**
-
 ---
 
-## 02 / TECHNICAL ARSENAL
+# 🛠️ Technology Stack
 
-Technologies I use, practice and continuously explore.
-
-### Programming Languages
-
+### 👨‍💻 Languages
+<br>
 <p>
-<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js&theme=dark](https://skillicons.dev/icons?i=c,cpp,java,python,js\&theme=dark)" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="45"/>
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="45"/>
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45"/>
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45"/>
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45"/>
 </p>
 
 `C` · `C++` · `Java` · `Python` · `JavaScript`
-
-### Web Development
-
+<br>
+### 🌐 Web Development
+<br>
 <p>
-<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,react&theme=dark](https://skillicons.dev/icons?i=html,css,bootstrap,react\&theme=dark)" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45"/>
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45"/>
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="45"/>
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45"/>
 </p>
 
 `HTML5` · `CSS3` · `Bootstrap` · `JavaScript` · `React`
-
-### Database & Development Tools
-
+<br>
+### 🗄️ Database & Development Tools
+<br>
 <p>
-<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=mysql,git,github,vscode\&theme=dark)" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width="55"/>
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45"/>
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45"/>
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45"/>
 </p>
 
 `MySQL` · `SQL` · `Git` · `GitHub` · `VS Code`
 
-### Core Computer Science
+---
+ ---
 
-| Domain          | Knowledge & Interests                      |
-| :-------------- | :----------------------------------------- |
-| Programming     | Object-Oriented Programming                |
-| Problem Solving | Logic Building & DSA                       |
-| Databases       | DBMS, SQL & MySQL                          |
-| Web             | Responsive Web Development                 |
-| AI/ML           | Artificial Intelligence & Machine Learning |
-| Development     | Debugging & Project Development            |
+# 🧠 What I'm Working On
+
+```text
+┌──────────────────────────────────────────-┐
+│              CURRENT FOCUS                │
+├──────────────────────────────────────────-┤
+│                                           │
+│  ⚡ JavaScript & React                   │
+│  🌐 Modern Web Development               │
+│  🗄️ SQL & Database Management            │
+│  🧩 Data Structures & Algorithms         │
+│  ☕ Java Development                     │
+│  🚀 Full-Stack Development               │
+│                                          │
+└──────────────────────────────────────────┘
+```
+
+My current focus is moving from **frontend development toward full-stack development**, while strengthening my programming fundamentals and problem-solving abilities.
 
 ---
 
-## 03 / ENGINEERING WORKBENCH
+# 📈 My Development Journey
 
-I believe practical implementation is one of the best ways to understand technology.
+<div align="center">
 
-Some areas I work on:
+```text
+       LEARN
+         │
+         ▼
+       BUILD
+         │
+         ▼
+       DEBUG
+         │
+         ▼
+      IMPROVE
+         │
+         ▼
+       DEPLOY
+         │
+         ▼
+       REPEAT 🔁
+```
 
-**01 — Web Engineering**
+</div>
 
-Building responsive websites and exploring modern frontend and full-stack development.
-
-**02 — Software Development**
-
-Writing structured programs, understanding OOP concepts and improving programming fundamentals.
-
-**03 — AI & Machine Learning**
-
-Exploring machine learning algorithms, data preprocessing and predictive analytics.
-
-**04 — Database Engineering**
-
-Working with SQL, relational database concepts, queries and database design.
+> **Every project is an opportunity to learn something new.**
 
 ---
 
-## 04 / SELECTED PROJECTS
+# 🧩 Problem Solving
 
-\<div align="center">
+I practice programming problems to strengthen my:
 
-<a href="[https://rohitjadhav-portfolio-site.app.orvisai.com](https://rohitjadhav-portfolio-site.app.orvisai.com)">
-<img src="[https://img.shields.io/badge/01-PERSONAL%20PORTFOLIO-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8](https://img.shields.io/badge/01-PERSONAL%20PORTFOLIO-0D1117?style=for-the-badge\&logo=googlechrome\&logoColor=38BDF8)"/>
+| Skill        | Focus                           |
+| :----------- | :-----------------------------  |
+| 🧠 Logic     | Logical thinking & reasoning    |
+| 🧩 DSA       | Data Structures & Algorithms    |
+| 🗄️ SQL      | Queries, functions & databases   |
+| ⚡ Efficiency | Time & Space Complexity        |
+| 💻 Coding    | Clean & maintainable solutions  |
+
+---
+
+# 🎯 2026 Roadmap
+
+* [ ] Master JavaScript & React
+* [ ] Learn Backend Development
+* [ ] Build Full-Stack Applications
+* [ ] Strengthen DSA
+* [ ] Improve SQL & Database Design
+* [ ] Build Production-Level Projects
+* [ ] Contribute to Open Source
+* [ ] Develop a Strong Developer Portfolio
+* [ ] Prepare for Software Development Opportunities
+
+---
+
+# 🌐 Across the Web..
+
+<div align="center">
+
+### 💻 Code
+ 
+<a href="https://github.com/rohitjadhav2012">
+<img src="https://cdn.simpleicons.org/github/181717" width="38"/>
 </a>
-
-**My Developer Identity**
-
-A personal website showcasing my background, technical skills, projects and development journey.
 
 <br>
 
-<a href="[https://github.com/rohitjadhav2012](https://github.com/rohitjadhav2012)">
-<img src="[https://img.shields.io/badge/02-GITHUB%20PROJECTS-0D1117?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/02-GITHUB%20PROJECTS-0D1117?style=for-the-badge\&logo=github\&logoColor=white)"/>
+**GitHub**
+
+Explore my projects, experiments and development work.
+
+---
+
+### 🧩 Problem Solving
+
+<a href="https://leetcode.com/u/Rohitjadhav2005/">
+<img src="https://cdn.simpleicons.org/leetcode/FFA116" width="38"/>
 </a>
 
-**Software & Development Projects**
+<br>
 
-Explore my repositories, coding experiments and practical implementations.
+**LeetCode**
 
-</div>
+Follow my journey in Data Structures, Algorithms and SQL.
 
 ---
+### 💼 My Portfolio
 
-## 05 / PROBLEM SOLVING MINDSET
-
-I practice programming to improve my analytical thinking and coding abilities.
-
-| Focus Area          | Objective                                 |
-| :------------------ | :---------------------------------------- |
-| 🧠 Logical Thinking | Develop efficient solutions               |
-| 🧩 DSA              | Understand data structures and algorithms |
-| ⚡ Optimization      | Improve time and space complexity         |
-| 🗄️ SQL             | Write effective database queries          |
-| 💻 Programming      | Write readable and maintainable code      |
-
-<div align="center">
-
-<a href="[https://leetcode.com/u/Rohitjadhav2005/](https://leetcode.com/u/Rohitjadhav2005/)">
-<img src="[https://img.shields.io/badge/LEETCODE-My%20Coding%20Journey-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LEETCODE-My%20Coding%20Journey-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>
+ 
+<a href="https://rohitjadhav-portfolio-site.app.orvisai.com ">
+   
 </a>
 
+<br>
+
+**Portfolio**
+
+Connect with me professionally and follow my career journey.
+
+---
+
+### 💼 Professional Network
+
+ 
+<a href="https://www.linkedin.com/in/rohit-jadhav-9474ab32a/">
+  <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="50" alt="LinkedIn"/>
+</a>
+
+<br>
+
+**LinkedIn**
+
+Connect with me professionally and follow my career journey.
+
+---
+
+### ✉️ Direct Contact
+
+<a href="https://mail.google.com/mail/u/0/#inbox">
+<img src="https://cdn.simpleicons.org/gmail/EA4335" width="38"/>
+</a>
+
+<br>
+
+**Email**
+
+For collaboration, opportunities and professional communication.
+
 </div>
 
 ---
-
-## 06 / CURRENT DEVELOPMENT ROADMAP
-
-My continuous learning roadmap:
-
-- [x] Programming Fundamentals
-- [x] HTML, CSS & JavaScript Fundamentals
-- [x] Git & GitHub Basics
-- [x] SQL & MySQL Fundamentals
-- [ ] Advanced JavaScript
-- [ ] React Development
-- [ ] Node.js & Express.js
-- [ ] Full-Stack Application Development
-- [ ] Advanced DSA & Problem Solving
-- [ ] Machine Learning Applications
-- [ ] Open Source Contributions
-- [ ] Production-Ready Projects
-
----
-
-## 07 / GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=rohitjadhav2012&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=rohitjadhav2012\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
+## ⚡ Build. Break. Learn. Improve.
 
-<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rohitjadhav2012&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=rohitjadhav2012\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+**Thanks for visiting my profile.☺️**
 
-<br> <br>
+<br>
 
-<img width="65%" src="[https://streak-stats.demolab.com?user=rohitjadhav2012&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=rohitjadhav2012\&theme=tokyonight\&hide_border=true)"/>
-
-</div>
-
----
-
-## 08 / CONNECT & COLLABORATE
-
-I'm always interested in learning from developers, exploring new technologies and collaborating on meaningful projects.
-
-<div align="center">
-
-<a href="[https://github.com/rohitjadhav2012](https://github.com/rohitjadhav2012)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/rohit-jadhav-9474ab32a/](https://www.linkedin.com/in/rohit-jadhav-9474ab32a/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://rohitjadhav-portfolio-site.app.orvisai.com](https://rohitjadhav-portfolio-site.app.orvisai.com)"> \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-0891B2?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/> \</a> <a href="[https://leetcode.com/u/Rohitjadhav2005/](https://leetcode.com/u/Rohitjadhav2005/)"> \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/> \</a>
-
-<br><br>
-
-### "Great software is built through curiosity, consistency and creativity."
-
-**Thanks for visiting my GitHub profile!**
-
-<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,50:142B50,100:0B1020&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0077B6,50:142B50,100:0B1020\&height=110\&section=footer)"/>
-
-</div>
+ 

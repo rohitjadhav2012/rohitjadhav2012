@@ -1,4 +1,4 @@
-\<div align="center">
+ \<div align="center">
 
 \<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,50:142B50,100:0077B6&height=190&section=header&text=ROHIT%20JADHAV&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20DEVELOPMENT%20%7C%20AI%20%26%20ML%20%7C%20ENGINEERING&descSize=13&descAlignY=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&color=0:0B1020,50:142B50,100:0077B6\&height=190\&section=header\&text=ROHIT%20JADHAV\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=42\&desc=SOFTWARE%20DEVELOPMENT%20%7C%20AI%20%26%20ML%20%7C%20ENGINEERING\&descSize=13\&descAlignY=65\&animation=fadeIn)"/>
 
